@@ -1,0 +1,353 @@
+{
+    "constraints": {
+        "0e3071ae-8001-4968-a71a-ce06b2a85a0c": {
+            "distance": 70.0,
+            "entity1": {
+                "entity": "b0b24936-c061-52ac-9362-d889a1040a21",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "b0b24936-c061-52ac-9362-d889a1040a21",
+                "point": 2
+            },
+            "group": "b6a9edfb-60b6-4a72-ab82-a75d1c0b2845",
+            "offset": [
+                1.3592631418183316,
+                -2.1576973089965747,
+                -1.0592556645274271
+            ],
+            "type": "point_distance",
+            "wrkpl": "00000000-0000-0000-0000-000000000000"
+        },
+        "13275b7f-9de5-4249-9164-6b289d8d6b34": {
+            "entity1": {
+                "entity": "e682d302-05bd-4723-9580-00e4362ea143",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "e682d302-05bd-4723-9580-00e4362ea143",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "vertical",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "17d8e09a-dc11-44cd-84e1-149879329f32": {
+            "distance": 8.0,
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 3
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "offset": [
+                1.2621541023254395,
+                -1.7168002724647522,
+                0.0
+            ],
+            "type": "point_distance_horizontal",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "2b22e553-c26a-4008-80bf-9da8c943205c": {
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "horizontal",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "76946bdd-10f1-4bf0-b6ca-f5b5f8d3c48b": {
+            "entity1": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "vertical",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "80793787-9552-4b5b-b096-e059e40c23ae": {
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 2
+            },
+            "entity2": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "8b986890-e76b-46b9-898a-2faab8e2f551": {
+            "entity1": {
+                "entity": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 3
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "940e9c7a-de2f-494b-b223-8d5b34dddc2d": {
+            "distance": 1.5,
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 2
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 3
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "offset": [
+                4.9754180908203125,
+                -0.12700361013412476,
+                0.0
+            ],
+            "type": "point_distance_vertical",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "987305fe-41d8-4938-8a83-f3cb1f137e0a": {
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "e682d302-05bd-4723-9580-00e4362ea143",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "c5b5df61-cc1a-4247-b8a7-0ebf802b60ac": {
+            "entity1": {
+                "entity": "6671485a-e021-4523-b656-0ef7e3cb86fa",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 1
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "d1ab2ce6-ea21-486e-bbcb-a862e953a1d7": {
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 3
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 4
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "d6335fdf-7243-409b-8323-a92716b46235": {
+            "entity1": {
+                "entity": "6671485a-e021-4523-b656-0ef7e3cb86fa",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "6671485a-e021-4523-b656-0ef7e3cb86fa",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "horizontal",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "d9602a90-ae98-4bb0-8870-c0806f59ef2a": {
+            "distance": 16.0,
+            "entity1": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "2785f750-a273-484f-94b2-26b2d20d8143",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "offset": [
+                0.2782711982727051,
+                1.2687265872955322,
+                0.0
+            ],
+            "type": "point_distance_horizontal",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "fc8b62da-c0e1-4fbd-8a46-f0dd8a758eeb": {
+            "entity1": {
+                "entity": "6671485a-e021-4523-b656-0ef7e3cb86fa",
+                "point": 2
+            },
+            "entity2": {
+                "entity": "e682d302-05bd-4723-9580-00e4362ea143",
+                "point": 1
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "points_coincident",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "fe9604f2-5434-49eb-b457-ea30ca9cdf8b": {
+            "distance": 25.0,
+            "entity1": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 1
+            },
+            "entity2": {
+                "entity": "ae84e70c-e2c4-4c2c-9014-f71dea5e203c",
+                "point": 2
+            },
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "offset": [
+                0.7615022659301758,
+                -0.4994654655456543,
+                0.0
+            ],
+            "type": "point_distance_vertical",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        }
+    },
+    "entities": {
+        "2785f750-a273-484f-94b2-26b2d20d8143": {
+            "c1": [
+                -0.0,
+                -0.0
+            ],
+            "c2": [
+                -0.0,
+                -0.0
+            ],
+            "construction": false,
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "name": "",
+            "p1": [
+                -8.000000000000002,
+                -1.4999999999999991
+            ],
+            "p2": [
+                8.0,
+                -1.4999999999999991
+            ],
+            "type": "bezier_2d",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "6671485a-e021-4523-b656-0ef7e3cb86fa": {
+            "construction": false,
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "name": "",
+            "p1": [
+                8.0,
+                -26.5
+            ],
+            "p2": [
+                -8.000000000000002,
+                -26.5
+            ],
+            "type": "line_2d",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "ae84e70c-e2c4-4c2c-9014-f71dea5e203c": {
+            "construction": false,
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "name": "",
+            "p1": [
+                8.0,
+                -26.5
+            ],
+            "p2": [
+                8.0,
+                -1.4999999999999991
+            ],
+            "type": "line_2d",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        },
+        "e682d302-05bd-4723-9580-00e4362ea143": {
+            "construction": false,
+            "group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "name": "",
+            "p1": [
+                -8.000000000000002,
+                -26.5
+            ],
+            "p2": [
+                -8.000000000000002,
+                -1.4999999999999991
+            ],
+            "type": "line_2d",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        }
+    },
+    "groups": {
+        "7a2e4d21-9f0c-4a59-aec8-4435a8798615": {
+            "active_wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc",
+            "body": null,
+            "index": 1,
+            "name": "Sketch 1",
+            "operation": "union",
+            "type": "sketch"
+        },
+        "958291ab-b54e-425d-a5d5-b1f1fdd26e94": {
+            "active_wrkpl": "00000000-0000-0000-0000-000000000000",
+            "body": {
+                "color": null,
+                "name": "Body"
+            },
+            "index": 0,
+            "name": "Reference",
+            "show_xy": true,
+            "show_yz": true,
+            "show_zx": true,
+            "type": "reference",
+            "xy_size": [
+                100.0,
+                100.0
+            ],
+            "yz_size": [
+                100.0,
+                100.0
+            ],
+            "zx_size": [
+                100.0,
+                100.0
+            ]
+        },
+        "b6a9edfb-60b6-4a72-ab82-a75d1c0b2845": {
+            "active_wrkpl": "00000000-0000-0000-0000-000000000000",
+            "body": null,
+            "direction": "normal",
+            "dvec": [
+                -8.704062756622367e-15,
+                -9.053293605491586e-16,
+                70.0
+            ],
+            "index": 2,
+            "mode": "single",
+            "name": "Extrude 1",
+            "operation": "union",
+            "source_group": "7a2e4d21-9f0c-4a59-aec8-4435a8798615",
+            "type": "extrude",
+            "wrkpl": "155d24b7-26e7-5573-b3c5-ee7acc8b72cc"
+        }
+    },
+    "type": "document",
+    "version": 35
+}

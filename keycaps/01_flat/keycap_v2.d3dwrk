@@ -1,0 +1,72 @@
+{
+    "workspace_views": {
+        "48a3fcbb-bdef-4fc3-a938-17686b382adf": {
+            "cam_distance": 44.44459915161133,
+            "cam_quat": [
+                0.33501455187797546,
+                0.08144304901361465,
+                0.13495059311389923,
+                0.9289352297782898
+            ],
+            "center": [
+                10.914484977722168,
+                0.9374395608901978,
+                -1.9380052089691162
+            ],
+            "curvature_comb_scale": 0.0,
+            "document": {
+                "body_views": {
+                    "00e82afa-0889-4e30-9735-3d7bd30f3ca4": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "227d399a-fc0a-419c-8dd2-b81b270b3b4d": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "281a3468-1d1b-4916-aaef-27c49e20a21a": {
+                        "expanded": true,
+                        "solid_model_visible": false,
+                        "visible": true
+                    },
+                    "4448b603-b077-4c5b-b203-d6e99b4c9ed0": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "5548da81-bd36-4592-a3c6-c5660b74fa4e": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "b17928f2-8327-443d-aa91-013fd28bfa53": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "c7b7eb99-c9c5-431b-bda3-812b9547eebc": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    }
+                },
+                "current_group": "a097b951-358b-477d-b025-872fcda1b1fc",
+                "entity_views": {},
+                "group_views": {
+                    "5548da81-bd36-4592-a3c6-c5660b74fa4e": {
+                        "visible": true
+                    },
+                    "a097b951-358b-477d-b025-872fcda1b1fc": {
+                        "visible": true
+                    }
+                }
+            },
+            "hide_irrelevant_workplanes": false,
+            "name": "",
+            "projection": "ortho",
+            "show_construction_entities_from_previous_groups": false
+        }
+    }
+}

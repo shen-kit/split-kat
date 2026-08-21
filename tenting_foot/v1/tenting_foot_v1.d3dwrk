@@ -1,0 +1,45 @@
+{
+    "workspace_views": {
+        "d983d33a-a472-4c49-ac45-cba2c6b22d9a": {
+            "cam_distance": 100.00096130371094,
+            "cam_quat": [
+                0.3515033721923828,
+                -0.0018624812364578247,
+                -0.08442696183919907,
+                0.9323701858520508
+            ],
+            "center": [
+                3.4989333152770996,
+                -6.589102268218994,
+                -5.688501358032227
+            ],
+            "curvature_comb_scale": 0.0,
+            "document": {
+                "body_views": {
+                    "45560ac6-76d2-4584-afbf-c8e6ef76463e": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "b3d28cdf-cb3b-4afc-8ac4-013f786e98f6": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    },
+                    "cbdf989f-6f09-4320-b53d-98b40dd7d5af": {
+                        "expanded": true,
+                        "solid_model_visible": true,
+                        "visible": true
+                    }
+                },
+                "current_group": "b0d60c48-242c-4d93-85d9-2b9d0ae278aa",
+                "entity_views": {},
+                "group_views": {}
+            },
+            "hide_irrelevant_workplanes": false,
+            "name": "",
+            "projection": "ortho",
+            "show_construction_entities_from_previous_groups": false
+        }
+    }
+}
